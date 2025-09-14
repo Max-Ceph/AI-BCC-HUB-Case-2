@@ -1,0 +1,85 @@
+{
+    "source_pdf": "4392.pdf",
+    "pdf_pages": [
+        {
+            "page_num": 1,
+            "status": "completed",
+            "full_text": "[ g 6 g & 9 m g # 3 0 Шi I1 [ g 1 g Il Ш u g 1 1 : #1 g Гi Ё 1 m А 1i 9 Шl i I 0 1 $ 1 Ii 1 5 Nill ё @ 1 0 $ : 1 8 2 g 3 {l IIl & I g 2 1 1 # I % A IШ 8 8 g \" 2 [ 2 $ 1 & Ё к ё 4 #l li 2 ; 3 1 1 g : ! p ! g 1 0 L1 2ё 1 6 : 1 1 1 А Nl Ё l ~ Ill g : {ll 2 [ # g [ Il Ё 1 m 1 [ ( 1 [ p 5 Il1 [uяф 6 Шl g I 1 p ₽ g А Ill 1 Ili| N m 1 : Ii 0  0 g & 1  1 $ 8 0 s 0 g m g 1 3 ~ 8 [ 1 Ё I I g Шi 8 Mlli \" Ё Ii Ill # я 2 ~ ~ g $; g ~ < g 2 { 2 2 g g g",
+            "extracted_fields": {
+                "currency": "RUB"
+            }
+        },
+        {
+            "page_num": 2,
+            "status": "completed",
+            "full_text": "4 [ y m 0  P #e [ 23 ; ' Ш [ g & 2: А 1 3 4 Ё # Ё 3 Iili $ 1 Il i 1 4 3 1 ц' Ii Ё 1 % Iil 5 I [ ё # Ё IIi F [ Il э I{ 9 [ 1 1 ё Ill g Ё 1 # #l $ Ё 1 2 g #1 ё Il $ 1 % I 5 1 1 Е ( 1 i I Ill ы ё [ [ ч ' 1 н Ili 5 0 g ! 8 ' IIl 2 Il 0 Ё[ g 1 и ё д I# 1 g [ А 1 g : Iill $ Iil g Ml 1 Ё Ё 2 5 {li 2 5 1 ы 1 3 g ё Ё Il 1 m 1 Ml < I g ill : ( Il  Ilif g 6 : 1 : p 1 g 0 : 2 I Е 1 Il & 2 [ 1 я p # m Il m Ill ; I g 1 0 Ill с я ~ 6 ; $ + 8 7 $ ё Ё ё ё ё ё 2",
+            "extracted_fields": {
+                "currency": "USD"
+            }
+        },
+        {
+            "page_num": 3,
+            "status": "completed",
+            "full_text": "3 9 p # g Iil $ 8 Nl ё jЙNL ~ If 5 [ 0 ; 1 1 5 ё Ili Ё 3 I1 g 1 1 Iili 5 g 1 а N1 5 m 1 2 g Iil 1 I1 g 5 I 1 1 0 3 I ~ g < g ШN1 1 0 & !1 ё 4 Ё I g 9 m : { а Ё m = 1 8 1 $ 1 : 1 Mll | illl g $ ! 7 1 { 1 Illlh 4 Il 1 9 Hl 1 6 m #  g % p 1 g ' 9 1 ё и 1 [ ! 1 g 1 1 C Ill g g 3 gе + ill 8 Ill I IIl Il я # Will 5 ! 1 m : ! $ : 3f g ё ё Il Il Il 5 9 # 1 1 $ Il + # # 1 Ё @ * 5 % $ Ё Ё 1 8 ё Г $ 8 @ 2 3 ё 5",
+            "extracted_fields": {
+                "currency": "USD"
+            }
+        }
+    ],
+    "source_xlsx": "4392.xlsx",
+    "excel_text_data": {
+        "amount": "Записи в документе клиента, текст",
+        "date": "Данные"
+    },
+    "excel_ocr_results": [
+        {
+            "page_num": "excel_img_1",
+            "status": "completed",
+            "full_text": "2 8 1",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_2",
+            "status": "completed",
+            "full_text": "5 1 2 Ё g",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_3",
+            "status": "completed",
+            "full_text": ": ё g : g",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_4",
+            "status": "completed",
+            "full_text": "2,1, Общая сумма договора составляет 182 117 993,91 (Сто восемьдесят два миллнонов сто семнадцать тысяч девятьсот девяносто три российских 91 копейка); НДС 0%: Соглашсние цене является   сущсственным условием настоящсго  Договора Изменение стоимасти Товара после подпнсания Приложения Ng] одостороннем порядке допускается Рубля",
+            "extracted_fields": {
+                "amount": "",
+                "currency": "RUB"
+            }
+        },
+        {
+            "page_num": "excel_img_5",
+            "status": "completed",
+            "full_text": "",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_6",
+            "status": "completed",
+            "full_text": "я Nl # Il а 1 ₽ Wl 5 :  8 : [ Il ё 8 ",
+            "extracted_fields": {
+                "currency": "RUB"
+            }
+        }
+    ]
+}

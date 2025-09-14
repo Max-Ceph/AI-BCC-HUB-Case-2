@@ -1,0 +1,83 @@
+{
+    "source_pdf": "199.pdf",
+    "pdf_pages": [
+        {
+            "page_num": 1,
+            "status": "completed",
+            "full_text": "~ a @ ( m m [ 1 ё Ill 1 #1 $ # 1 Е Ill : [ @ ШIl! a g 0 { 1 1 ~ 1 [ Il 0 I 0 Ё I 1 [ m 1 # Ё = I 1 I ё 1 @ 2 Il I ё 1 g NII 5 il I! 3\" [ 1 $ g I 1 : = а 1 a 2 ! I 1 : I ' # 2 m ! ! 1 g m 1 C 2 s 1 Е ] Il ; ; 1 g I Ё 2 Illl ~ : 1 # 0 Il | 1 1 # m il @ g | ~ 1 Il @ ё 0 Il 8 $ [ I g 1 Ill 1 3 0 Шl 1 # 1 2 @ 2g [ 0 : 0 1 = # ~ I ~ Ё ШП 2 m 2 Шii 0 1 2 [ #g 1 m 2 $ ~ I1 m 1 2 Ml g 2 Е 2 11 1 & : I Е [ ' 5 $ 2 ~ [ # ё Illil Ё ~ 3 @ g 1 m g 0 1 # I 0 ~ 3 = 0 1 2 Il 1 8 0 2 I аg m Ё I Ii а Е ю ё ШМ Ii 0n ! 1 5 1 я ё Il m 1 0 1 #g 1 3 0 [ 0 ₽ 1 g I $ 1 е 1 ( s Ml 1 5 9 1 $ ; 2 1 0 1 $ Е { I [ [ Il Il z Il ё : # I g Il # Ill g Ё Ii g Il Ё Ili 0 I Ё Ill 0 Ill 2 сi 3 I > ~ € е $ + [ 9 ч \" 2 ё д : Ё F 7 n < ( 2 2 ё 3 ё 8 2 :",
+            "extracted_fields": {
+                "currency": "RUB"
+            }
+        },
+        {
+            "page_num": 2,
+            "status": "completed",
+            "full_text": "a 0  3 g 2 $ g я Il g Liit 2 g $ 1 Ё Ifi g ~ 1 ШNI ё 8 1 1 0 1i 1 1 8р INi I I Е : m Ii ~ I ~ ; m ё 1 2 3 $ 5 u 2 % {ll я ~ ё g 1 Ii @ Il 3 ё 1 ё 1 I < 1 $ g @ # 8 m $ 5 I! g Ili и; N Ё I Ё @ m # ~ g ili m Il  2 Е Il 1 Ill m IIl 1 x Il 2 m m m L Ё m а g l 2 1 #ё ё 1 0 1 3 2 1 2 1 ~ g # Iilfillll g il m 31 I ~ ~ 8 IN % ё 1 $ m 1 1 а 1 ~ 1 е ё : m 5 [ ~ @ 8 ! g 1 I [ Ё 1 11 2 g {ll 6 6 3 & ё I Ill g I g ₽ # # 3 g 3 2 & 1 > 3 & I g 5 2 1 & я ШШ 5й $ Ё 2 g Il { Дl | Ё 1 [ 0 2 m gg 1 I# @ II a I 2 1 g a 2 lliil g a g Ill [ll 6 Il I #2 1 m Ш \" g # Ё т Il Е ё 1 # 1 0 2 $ 2 Ill ё IIl g Il m Ей 1 g 1 $ 1 g Il Ё : Il ш 1 I 2 E I ё 1 Ilil g g ё : # 1 : > #l 2 m ; ~ 5 ~ < $ ~ ' ; ё ё 2 2",
+            "extracted_fields": {
+                "currency": "RUB"
+            }
+        },
+        {
+            "page_num": 3,
+            "status": "completed",
+            "full_text": "6 6 m g 8 ! ё a Е g II $ 6 1 $ 6 I1 # 1 : Ii ; N'il 8 1 Ё $ 3 a 6 2 g g ; 1 ё 2 ё 8 g #: I il [ m ё IilI ; g { Ё 2 а II 8 5 ё # 1 3 It g а & a 2 0 ЁЁ ШI 0 2 1 Е ё li Ш 8 [ 1 5 I g iL ё g ~ 1 i m Il 11 $ [i g 1 a Ё g ! ё 1 g  1 5 IM 1 g 3 [ I1 Il ! ё ' ; Ш Ё 1 Il g 0 I $ 1 1 Е m g [ g 1 1 ~ Il & ! # 1 3 [\" m m @ 1 Ilil 1 1 : 1 g 1 6 Il 5 1 {Ille ё Illl 0 1 0 Il u 1 $ 3 6 I 2 : Ш $ 8 $ 1 E 3 & 1 #l ~ 2 1 g  1 1 0 #Е 1 ё @ 2 1 2 I > Illl ~ 1 1 1 2 Шl 1 # 5 a Mll g Ill 1 0 s ё ~ 1 2 ё @ 1 $ 1 g $ 2 Illl 1 g 5 # I 1 #[ @ I ; 5 1 $ # > Е Ill a 1 6 = 1 $ Ш 8 ill г 0 о $ 5 $ 5 5 $ & $ '5 $ о w 2 2 2 2 2",
+            "extracted_fields": {
+                "currency": "USD"
+            }
+        }
+    ],
+    "source_xlsx": "199.xlsx",
+    "excel_text_data": {
+        "amount": "Данные "
+    },
+    "excel_ocr_results": [
+        {
+            "page_num": "excel_img_1",
+            "status": "completed",
+            "full_text": "",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_2",
+            "status": "completed",
+            "full_text": "Iь",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_3",
+            "status": "completed",
+            "full_text": "# ё Illi =",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_4",
+            "status": "completed",
+            "full_text": "ё 3 Iilll",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_5",
+            "status": "completed",
+            "full_text": "# F'",
+            "extracted_fields": {
+                "currency": null
+            }
+        },
+        {
+            "page_num": "excel_img_6",
+            "status": "completed",
+            "full_text": "# F'",
+            "extracted_fields": {
+                "currency": null
+            }
+        }
+    ]
+}
